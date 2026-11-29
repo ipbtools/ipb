@@ -6,6 +6,9 @@ branch may be ahead of Homebrew HEAD. Check the running path with `command -v ip
 
 ## User guides
 
+
+[Interactive multilingual guide (11 languages)](multilingual/README.md)
+
 | Need | Read |
 | --- | --- |
 | Install, update, select a device, command overview | [README](../README.md) |

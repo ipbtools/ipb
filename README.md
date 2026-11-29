@@ -516,3 +516,8 @@ records the roadmap; older platform rows are historical, while the current suppo
 is macOS 27 + Xcode 27 + iOS 27+. [Standalone distribution](docs/standalone-distribution.md)
 describes the Xcode-free direction; [research](docs/research/) contains capability and peer-tool
 comparisons plus independent direction reviews.
+
+
+## Multilingual documentation
+
+[Interactive user guide in 11 languages](docs/multilingual/README.md)
